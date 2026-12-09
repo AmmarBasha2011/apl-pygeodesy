@@ -1,20 +1,20 @@
 {
-  "name": "pygeodesy",
-  "package": "pygeodesy",
-  "version": "1.0.0",
-  "title": "مكتبة pygeodesy — مكتبة pygeodesy للغة APL للغة APL",
-  "description": "مكتبة pygeodesy للغة APL. كلمات عربية للغة APL تلف حزمة pygeodesy.",
-  "entry": "pygeodesy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygeodesy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygeodesy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygeodesy"
+ "name": "pygeodesy",
+ "package": "pygeodesy",
+ "version": "1.0.0",
+ "title": "مكتبة pygeodesy للغة APL",
+ "description": "مكتبة pygeodesy للغة APL. كلمات عربية للغة APL تلف حزمة pygeodesy.",
+ "entry": "pygeodesy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygeodesy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygeodesy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygeodesy"
 }
